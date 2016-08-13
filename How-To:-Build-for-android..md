@@ -1,4 +1,4 @@
-# How To: Build for android.
+## 7 Step Process
 
 1. To start download the android sdk <https://developer.android.com/studio/index.html#downloads> ( you only need the command line tools ), and the android ndk <https://developer.android.com/ndk/downloads/index.html>.
 
@@ -18,3 +18,5 @@ or
 ```
 make android-with-ads --silent
 ```
+
+7. You will be prompted for keystore stuff, fill it out ( you only have to once ).  You will also be prompted for keystore password which you'll have to type in every time, but after that the rest is automatic and your program will be running on your phone!  Yay!
