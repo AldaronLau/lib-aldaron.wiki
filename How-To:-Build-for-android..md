@@ -11,12 +11,12 @@
 5. Plug in device through USB you want to test on.
 
 6. Open up project you want to port in terminal and type:
-```
-make android --silent
-```
-or
-```
-make android-with-ads --silent
-```
+    ```
+    make android --silent
+    ```
+    or
+    ```
+    make android-with-ads --silent
+    ```
 
 7. You will be prompted for keystore stuff, fill it out ( you only have to once ).  You will also be prompted for keystore password which you'll have to type in every time, but after that the rest is automatic and your program will be running on your phone!  Yay!
