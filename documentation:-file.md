@@ -4,6 +4,13 @@ These functions uses linux-style file names regardless of which operating system
 These functions all return NULL unless there is an error; then they return the error in a null-terminated string.
 
 ---
+
+    const char* la_file_basename(char* base, const char* filename);
+
+Get the name of the directory that "filename" is in and save it to "base".  The size of base must be equivalent to the size of "filename" minus 1.  To declare "base" correctly use: `char base[strlen(filename)];`.
+
+---
+
     const char* la_file_append(const char* filename, const void* data, size_t size);
 
 Append "size" bytes of "data" to the file "filename".
