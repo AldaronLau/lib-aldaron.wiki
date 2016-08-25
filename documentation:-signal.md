@@ -1,3 +1,5 @@
+# Here are functions for sending signals between threads
+
 Use this API to send a signal to a thread.
 
 ----
