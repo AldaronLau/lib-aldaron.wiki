@@ -1,0 +1,32 @@
+These functions are for manipulating memory.
+
+    void* la_memory_clear(void* data, size_t size);
+
+Sets the first "size" bytes of "data" to 0 (uint8_t).
+This function returns "data".
+
+    void* la_memory_copy(const void* src, void* dst, size_t size);
+
+Copy "size" bytes from "src" to "dst".
+This function returns "dst".
+
+    void* la_memory_stringcopy(const char* src, char* dst, size_t size);
+
+Copy "size" bytes of a string from "src" to "dst", and add a null terminating byte.
+So, "dst" must have "size" + 1 bytes allocated to prevent memory errors.
+This function returns "dst".
+
+    void* la_memory_makecopy(void* data, size_t size);
+
+Allocate new dynamic memory of "size" bytes,  And copy "size" bytes of "data" to it.
+This function returns a copy of "data".
+
+    void* la_memory_allocate(size_t size);
+
+Allocate new dynamic memory of "size" bytes.  The memory is initialized to 0.
+This function returns a pointer to the newly allocated dynamic memory.
+
+    void* la_memory_free(void* data);
+
+Free dynamic memory "data".
+This function returns NULL.  I recommend you use it like this: `data = la_memory_free(data)`.
