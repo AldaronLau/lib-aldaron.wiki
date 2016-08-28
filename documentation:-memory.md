@@ -40,6 +40,12 @@ This function returns a pointer to the newly allocated dynamic memory.
 
 ----
 
+    void* la_memory_resize(void* data, size_t size);
+
+Resize data allocated with `la_memory_allocate()` to "size" bytes.  The new memory is not initialized.
+
+----
+
     void* la_memory_free(void* data);
 
 Free dynamic memory "data".
