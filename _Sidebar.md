@@ -4,6 +4,7 @@
 [memory](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-memory)
 [signal](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-signal)
 [thread](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-thread)
+[buffer](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-buffer)
 
 ## Tutorials
 
