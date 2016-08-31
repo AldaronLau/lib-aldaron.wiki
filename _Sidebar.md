@@ -5,6 +5,7 @@
 [signal](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-signal)
 [thread](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-thread)
 [buffer](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-buffer)
+[safe](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-safe)
 
 ## Tutorials
 
