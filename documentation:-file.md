@@ -17,8 +17,42 @@ Append "size" bytes of "data" to the file "filename".
 
 ---
 
+    const char* la_file_truncate(const char* filename);
+
+Delete all of the bytes in a file, so it becomes empty.
+
+---
+
+    uint8_t la_file_exist(const char* path);
+
+Returns:
+- FILE_TYPE_NONE or 0 when the file "path" doesn't exist.
+- FILE_TYPE_DIR or 1 when the file "path" is a directory
+- FILE_TYPE_FILE or 2 when the file "path" exists and is a file.
+- FILE_TYPE_UNKNOWN or 3 when the user doesn't have permission to open the file.
+
+---
+
+    const char* la_file_load(la_buffer_t* load, const char* file_name);
+
+Copy contents of file "file_name" into buffer "load".
+
+---
+
     const char* la_file_mkdir(const char* path);
 
 Create a directory, and any dependencies of that directory ( like `mkdir -p` )
+
+---
+
+    const char* la_file_resloc(const char* prg_folder, const char* rname);
+
+Returns the designated location for a resource file.  "prg_folder" is the name of the folder for all of the program's resources - it should be your name or company name followed by the name of the program or game, using an underscore as a separator (example: jeronlau_supergame ).  "rname" is the file name.  Here's an example scenario:
+
+    la_print("resource location = %s", la_file_resloc("jeronlau_ultraprogram", "user-preferences");
+
+Will give you the following output ( after creating the parent folder(s) ):
+
+    resource location = /home/jeron/.aldaron/jeronlau_ultraprogram/user-preferences
 
 ---
