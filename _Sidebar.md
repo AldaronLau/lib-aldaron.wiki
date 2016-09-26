@@ -1,4 +1,5 @@
 ## Function Documentation
+### base
 
 [file](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-file)
 [memory](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-memory)
@@ -6,6 +7,16 @@
 [thread](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-thread)
 [buffer](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-buffer)
 [safe](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-safe)
+
+### draw
+
+### audio
+
+### network
+
+### video
+
+---
 
 ## Tutorials
 
