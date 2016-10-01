@@ -56,6 +56,10 @@ Will give you the following output ( after creating the parent folder(s) ):
     resource location = /home/jeron/.aldaron/jeronlau_ultraprogram/user-preferences
 
 ---
+    void la_file_rm(const char* filename);
+Delete file pointed to by "filename" from the file system.
+
+---
     const char* la_file_loadzip(la_buffer_t* rtn, la_buffer_t* data, const char* file_name);
 Loads file "file_name" contained within zipfile "data" and stores output in "rtn".
 The return value is NULL unless there is an error.
