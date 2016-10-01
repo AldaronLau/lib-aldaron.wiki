@@ -2,7 +2,7 @@
 [lib-aldaron home](https://github.com/OxyDeadbeef/lib-aldaron/wiki)  
 [lib-aldaron code](https://github.com/OxyDeadbeef/lib-aldaron/)
 ## Documentation
-### base
+### [base](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-base)
 
 [file](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-file)
 [memory](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-memory)
