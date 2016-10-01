@@ -1,10 +1,7 @@
 ## Pages
-
-[lib-aldaron home](https://github.com/OxyDeadbeef/lib-aldaron/wiki)
-
+[lib-aldaron home](https://github.com/OxyDeadbeef/lib-aldaron/wiki)  
 [lib-aldaron code](https://github.com/OxyDeadbeef/lib-aldaron/)
-
-## Function Documentation
+## Documentation
 ### base
 
 [file](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-file)
