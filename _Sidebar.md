@@ -17,6 +17,7 @@
 [string](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-string)
 [math](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-math)
 [mode](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-mode)
+[list](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-list)
 
 ### draw
 
