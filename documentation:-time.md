@@ -11,6 +11,10 @@ Do nothing for the number of seconds specified.
 Get the number of seconds since the start of the program
 
 ---
+    double la_time_pulse(void);
+At the start of each second this function returns 0.  Near the end it gets close to 1, then goes back to zero.
+
+---
     double la_time_timer(double* timer);
 Return the number of seconds since the last call to `la_time_timer()`.
 
