@@ -1,5 +1,7 @@
+[lib-aldaron home](https://github.com/OxyDeadbeef/lib-aldaron/wiki)
+
+-
 ## Function Documentation
-#### [home](https://github.com/OxyDeadbeef/lib-aldaron/wiki)
 ### base
 
 [file](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-file)
