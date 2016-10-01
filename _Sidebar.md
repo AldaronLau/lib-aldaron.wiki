@@ -9,6 +9,7 @@
 [safe](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-safe)
 [time](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-time)
 [string](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-string)
+[math](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-math)
 
 ### draw
 
