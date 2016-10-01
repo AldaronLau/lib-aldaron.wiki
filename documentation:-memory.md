@@ -64,9 +64,3 @@ This function returns NULL.  I recommend you use it like this: `data = la_memory
 Get a piece of memory to be used instantly.  Any calls to la_memory_instant() on the same thread following the first call disqualifies the old memory.
 
 ----
-
-    const char* la_memory_dtostr(float value);
-
-Convert a double to a string.  The string returned is an instant, so if you don't use it right away, it may be freed or replaced with another variable.
-
-----
