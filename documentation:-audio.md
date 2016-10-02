@@ -24,7 +24,7 @@ If "w_audio" has finished than play "n_audio".  Fade in for "in" seconds.  And s
 
 ---
     void la_audio_stop(la_sound_t* audio, float out);
-Fade out "audio" for "out" seconds.
+Fade out "audio" for "out" seconds.  Pass NULL for "audio" to fade out all audio.
 
 ---
     void la_audio_load(la_audio_t* jlau, la_sound_t* audio, la_buffer_t* zipdata, const char* filename, uint8_t music);
