@@ -7,6 +7,14 @@ These functions manipulate ro's.  You must use them to draw on the screen.
 Resize an "ro" to a rectangle with width and height "w" & "h".
 
 ---
+    void la_ro_color_tris(la_window_t* window, la_ro_t *ro, float* triangles, float* colors, uint32_t tricount);
+Set an "ro" to vector graphics based on a sequence of triangles.  "triangles" is an array of triangles ( 9 floats per triangle: XYZ * 3).  "colors" is an array of colors, 1 color for each vertex.  "tricount" is how many triangles.
+
+---
+    void la_ro_plain_tris(la_window_t* window, la_ro_t *ro, float* triangles, float* colors, uint32_t tricount);
+Set an "ro" to vector graphics based on a sequence of triangles.  "triangles" is an array of triangles ( 9 floats per triangle: XYZ * 3).  "colors" is a color - 4 floats (RGBA).  "tricount" is how many triangles.
+
+---
     void la_ro_color_rect(la_window_t* window, la_ro_t* ro, float* colors, float w, float h);
 Set an "ro" to a gradient rectangle with width and height "w" & "h".  "colors" is 4x4 array of 4 colors with RGBA Channels.
 
@@ -21,6 +29,14 @@ Set an "ro" to a textured rectangle with width and height "w" & h". "tex" is a t
 ---
     void la_ro_change_image(la_ro_t *ro, uint32_t img, uint8_t w, uint8_t h, int16_t map, uint8_t orient);
 Change the texture of an "ro" to image "img".  Optionally use texture map: "w" is how many characters wide the texture is. "h" is How many characters high the texture is.  "map" is The character value to map.  Set "map" to -1 for full texture ( not using character map ).  When "map" is -1, "w" and "h" are ignored.  "orient" is 0 for normal rendering, 1 for upside-down rendering, and 2 for backwards rendering.
+
+---
+    void la_ro_change_color(la_ro_t* ro, float* rgba);
+Change the colors (gradient) of an "ro" to "rgba".
+
+---
+    void la_ro_change_plain(la_ro_t* ro, float* rgba);
+Change the color of an "ro" to "rgba".
 
 ---
     void la_ro_move(la_ro_t* ro, la_v3_t pos);
