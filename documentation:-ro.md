@@ -19,6 +19,10 @@ Set an "ro" to a single color rectangle with width and height "w" & "h".  "color
 Set an "ro" to a textured rectangle with width and height "w" & h". "tex" is a texture id.
 
 ---
+    void la_ro_change_image(la_ro_t *ro, uint32_t img, uint8_t w, uint8_t h, int16_t map, uint8_t orient);
+Change the texture of an "ro" to image "img".  Optionally use texture map: "w" is how many characters wide the texture is. "h" is How many characters high the texture is.  "map" is The character value to map.  Set "map" to -1 for full texture ( not using character map ).  When "map" is -1, "w" and "h" are ignored.  "orient" is 0 for normal rendering, 1 for upside-down rendering, and 2 for backwards rendering.
+
+---
     void la_ro_move(la_ro_t* ro, la_v3_t pos);
 Move an "ro" to "pos".
 
