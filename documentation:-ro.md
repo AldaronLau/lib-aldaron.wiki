@@ -54,6 +54,14 @@ Draw "ro" on the screen.
 Render onto the "ro" using pre-rendering.  "drawfn" is the function that draws onto the "ro".
 
 ---
+    uint8_t la_ro_collide(la_ro_t *ro1, la_ro_t *ro2);
+Returns 1 if the two renderable objects collide, otherwise returns 0.
+
+---
+    void la_ro_clamp(la_v3_t xyz, la_ro_t *ro, la_v3_t* rtn);
+Clamp a coordinate ( "xyz" ) to an renderable object ( "ro" ) and write it to "rtn".
+
+---
     void la_ro_free(la_ro_t *ro);
 Free an "ro".
 
