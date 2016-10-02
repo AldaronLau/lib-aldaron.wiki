@@ -11,7 +11,7 @@ Get the name of the directory that "filename" is in and save it to "base".  The 
 
 ---
 
-    const char* la_file_append(const char* filename, const void* data, size_t size);
+    const char* la_file_append(const char* filename, const void* data, uint32_t size);
 
 Append "size" bytes of "data" to the file "filename".
 
