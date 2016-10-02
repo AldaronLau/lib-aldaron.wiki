@@ -15,6 +15,10 @@ Set an "ro" to a gradient rectangle with width and height "w" & "h".  "colors" i
 Set an "ro" to a single color rectangle with width and height "w" & "h".  "colors" is an array of 4 values: RGBA.
 
 ---
+    void la_ro_image_rect(la_window_t* window, la_ro_t *ro, uint32_t tex, float w, float h);
+Set an "ro" to a textured rectangle with width and height "w" & h". "tex" is a texture id.
+
+---
     void la_ro_move(la_ro_t* ro, la_v3_t pos);
 Move an "ro" to "pos".
 
