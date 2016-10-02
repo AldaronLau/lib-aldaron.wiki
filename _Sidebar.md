@@ -3,7 +3,6 @@
 [lib-aldaron code](https://github.com/OxyDeadbeef/lib-aldaron/)
 ## Documentation
 ### [base](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-base)
-
 [file](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-file)
 [memory](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-memory)
 [signal](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-signal)
@@ -17,6 +16,7 @@
 [list](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-list)
 
 ### draw
+[ro](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-ro)
 
 ### [audio](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-audio)
 
