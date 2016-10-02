@@ -18,7 +18,7 @@
 
 ### draw
 
-### audio
+### [audio](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-audio)
 
 ### network
 
