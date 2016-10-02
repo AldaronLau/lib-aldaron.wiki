@@ -31,11 +31,3 @@ Fade out "audio" for "out" seconds.  Pass NULL for "audio" to fade out all audio
 Load an audiotrack from a zipfile.  "audio" is an unintialized audio object.  "zipdata" is zip data.  "filename" is the file from the zip to load.  "music" is whether the audio should be used as a music track or not.
 
 ---
-    la_audio_t* la_audio_init(void);
-Set up audio.
-
----
-    void la_audio_kill(la_audio_t* audio);
-Close audio.
-
----
