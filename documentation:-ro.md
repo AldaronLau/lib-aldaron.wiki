@@ -34,3 +34,7 @@ Draw "ro" on the screen.
 Render onto the "ro" using pre-rendering.  "drawfn" is the function that draws onto the "ro".
 
 ---
+    void la_ro_free(la_ro_t *ro);
+Free an "ro".
+
+---
