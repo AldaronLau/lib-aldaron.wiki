@@ -43,6 +43,10 @@ Change the color of an "ro" to "rgba".
 Move an "ro" to "pos".
 
 ---
+    void la_ro_draw_shader(la_ro_t* ro, jlgr_glsl_t* sh);
+Draw "ro" on the screen using shader "sh".
+
+---
     void la_ro_draw(la_ro_t* ro);
 Draw "ro" on the screen.
 
