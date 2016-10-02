@@ -1,0 +1,32 @@
+# RO ( Render-able Objects )
+
+These functions manipulate ro's.  You must use them to draw on the screen.
+
+---
+    void la_ro_rect(la_window_t* window, la_ro_t* ro, float w, float h);
+Resize an "ro" to a rectangle with width and height "w" & "h".
+
+---
+    void la_ro_color_rect(la_window_t* window, la_ro_t* ro, float* colors, float w, float h);
+Set an "ro" to a gradient rectangle with width and height "w" & "h".  "colors" is 4x4 array of 4 colors with RGBA Channels.
+
+---
+    void la_ro_plain_rect(la_window_t* window, la_ro_t* ro, float* colors, float w, float h);
+Set an "ro" to a single color rectangle with width and height "w" & "h".  "colors" is an array of 4 values: RGBA.
+
+---
+    void la_ro_move(la_ro_t* ro, la_v3_t pos);
+Move an "ro" to "pos".
+
+---
+    void la_ro_draw(la_ro_t* ro);
+Draw "ro" on the screen.
+
+---
+    void la_ro_pr_draw(la_ro_t* ro, uint8_t orient); ???
+
+---
+    void la_ro_pr(void* context, la_window_t* window, la_ro_t* ro, la_fn_t drawfn);
+Render onto the "ro" using pre-rendering.  "drawfn" is the function that draws onto the "ro".
+
+---
