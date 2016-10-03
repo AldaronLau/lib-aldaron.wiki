@@ -18,6 +18,7 @@
 ### draw
 [ro](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-ro)
 [text](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-text)
+[effect](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-effect)
 
 ### [audio](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-audio)
 
