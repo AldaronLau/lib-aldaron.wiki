@@ -55,9 +55,6 @@ Draw "ro" on the screen using shader "sh".
 Draw "ro" on the screen.
 
 ---
-    void la_ro_pr_draw(la_ro_t* ro, uint8_t orient); ???
-
----
     void la_ro_pr(void* context, la_window_t* window, la_ro_t* ro, la_fn_t drawfn);
 Render onto the "ro" using pre-rendering.  "drawfn" is the function that draws onto the "ro".
 
