@@ -43,7 +43,7 @@ Create a directory, and any dependencies of that directory ( like `mkdir -p` )
 
 ---
     la_list_t* la_file_ls(const char* dirname, uint8_t recursive);
-Returns a list of all of the files in directory "dirname".  If "recursive" is 1 then it will also include the files inside the folders that are inside "dirname".
+Returns a list of all of the files in directory "dirname".  If "recursive" is 1 then it will also include the files inside the folders that are inside "dirname".  The returned list must be freed with `cl_list_destroy()`.
 
 ---
     const char* la_file_resloc(const char* prg_folder, const char* rname);
