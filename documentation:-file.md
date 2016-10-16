@@ -38,15 +38,15 @@ Returns:
 Copy contents of file "file_name" into buffer "load".
 
 ---
-
     const char* la_file_mkdir(const char* path);
-
 Create a directory, and any dependencies of that directory ( like `mkdir -p` )
 
 ---
+    la_list_t* la_file_ls(const char* dirname, uint8_t recursive);
+Returns a list of all of the files in directory "dirname".  If "recursive" is 1 then it will also include the files inside the folders that are inside "dirname".
 
+---
     const char* la_file_resloc(const char* prg_folder, const char* rname);
-
 Returns the designated location for a resource file.  "prg_folder" is the name of the folder for all of the program's resources - it should be your name or company name followed by the name of the program or game, using an underscore as a separator (example: jeronlau_supergame ).  "rname" is the file name.  Here's an example scenario:
 
     la_print("resource location = %s", la_file_resloc("jeronlau_ultraprogram", "user-preferences");
