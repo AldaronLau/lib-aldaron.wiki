@@ -63,6 +63,8 @@ Delete file pointed to by "filename" from the file system.
     char la_file_savezip(const char* package_name, const char* file_name, void *data, uint64_t data_size);
 Add a file to a zip package.  "package_name" is the name of the package to add "file_name" to.  The contents to save to "file_name" is stored in "data".  "data_size" is the size of "data".
 
+Returns 1 if file is unable to be made.  Returns 0 on success.
+
 ---
     char* la_file_compress(const char* folder);
 Create zip file with the contents of the folder "folder".  Returns the name of the created package ( needs to be freed by programmer ).
