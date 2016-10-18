@@ -1,4 +1,6 @@
-![libaldaron](https://github.com/OxyDeadbeef/lib-aldaron/blob/master/resources/logo.png)
+<p align="center">
+  <img src="https://github.com/OxyDeadbeef/lib-aldaron/blob/master/resources/logo.png" alt="LIB ALDARON">
+</p>
 
 Welcome to the Lib Aldaron wiki!  This is the official location for Lib Aldaron documentation.
 
