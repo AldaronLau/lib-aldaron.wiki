@@ -25,7 +25,7 @@
 
 ### network
 
-### video
+### [video](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-video)
 
 ---
 
