@@ -59,6 +59,10 @@ Draw "ro" on the screen.
 Render onto the "ro" using pre-rendering.  "drawfn" is the function that draws onto the "ro".
 
 ---
+    float la_ro_ar(la_window_t* window);
+Get the aspect ratio of the window (y:x).  Usable as height of window on coordinate grid.
+
+---
     uint8_t la_ro_collide(la_ro_t *ro1, la_ro_t *ro2);
 Returns 1 if the two renderable objects collide, otherwise returns 0.
 
