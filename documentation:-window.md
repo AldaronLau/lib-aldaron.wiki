@@ -25,3 +25,11 @@ Change the window's name to "window_name".  You may never need to use this becau
 Change window's icon.  "buffer" is zip data, and "fname" is the name of the file inside the zip to load as a window icon.
 
 ---
+    float la_window_h(la_window_t* window);
+Get window's height minus the size of a banner, if there is one.
+
+---
+    void la_window_clear(float r, float g, float b, float a);
+Clear the window ( or current pre-renderer ) to one color.
+
+---
