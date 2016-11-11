@@ -32,3 +32,4 @@
 ## Tutorials
 
 [Build For Android](https://github.com/OxyDeadbeef/lib-aldaron/wiki/How-To:-Build-for-android.)
+[Build On Windows](https://github.com/OxyDeadbeef/lib-aldaron/wiki/How-To:-Build-On-Windows)
