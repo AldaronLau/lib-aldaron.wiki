@@ -14,17 +14,17 @@
 [math](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-math)
 [list](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-list)
 
-### screen
+### [screen](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-screen)
 [ro](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-ro)
 [text](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-text)
 [effect](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-effect)
 [window](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-window)
 
-### [speaker](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-audio)
+### [speaker](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-speaker)
 
 ### network
 
-### [camera](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-video)
+### [camera](https://github.com/OxyDeadbeef/lib-aldaron/wiki/documentation:-camera)
 
 ---
 
