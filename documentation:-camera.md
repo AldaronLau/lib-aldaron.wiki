@@ -1,4 +1,4 @@
-Functions for playing and recording video & pictures.
+These Functions capture video & pictures from a webcam or other camera.
 
 ---
     void la_video_make_jpeg(la_buffer_t* rtn, uint8_t quality, uint8_t* pxdata, uint32_t w, uint32_t h);
