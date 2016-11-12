@@ -1,6 +1,6 @@
 # Sound & Music
 
-These functions are for utilizing speakers!
+These functions utilize the speakers!
 
 ---
     void la_audio_play(la_audio_t* jlau, la_sound_t* audio, float in, la_v3_t* vec);
